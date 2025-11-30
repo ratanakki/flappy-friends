@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flappy Friends</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Player selection modal -->
+  <div id="playerModal" class="modal">
+    <div class="modal-content">
+      <h2>Select Player</h2>
+      <div class="player-buttons">
+        <button class="player-btn" data-player="Jayashree">Jayashree</button>
+        <button class="player-btn" data-player="Impana">Impana</button>
+        <button class="player-btn" data-player="Sinchana">Sinchana</button>
+        <button class="player-btn" data-player="Sahana">Sahana</button>
+      </div>
+      <p class="hint">Tap / Space to fly when game starts!</p>
+    </div>
+  </div>
+
+  <!-- Countdown overlay -->
+  <div id="countdownOverlay" class="overlay hidden">3</div>
+
+  <!-- End screen (win / lose) -->
+  <div id="endScreen" class="modal hidden">
+    <div class="modal-content">
+      <h2 id="endTitle">Game Over!</h2>
+      <!-- WIN IMAGE GOES HERE -->
+      <img id="winImage" class="win-image hidden" src="" alt="Winning image" />
+      <p id="endSubtitle"></p>
+      <div class="end-buttons">
+        <button id="restartBtn">Restart</button>
+        <button id="homeBtn">Go to Home</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Game canvas -->
+  <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>

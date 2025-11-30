@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(#70c5ce, #4ec0ca);
+}
+
+/* Canvas */
+canvas {
+  background-color: #4ec0ca;
+  border: 2px solid #333;
+  border-radius: 10px;
+}
+
+/* Modals & overlays */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.5);
+  z-index: 10;
+}
+
+.modal-content {
+  background: #ffffff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 280px;
+}
+
+.modal-content h2 {
+  margin-top: 0;
+}
+
+.player-buttons, .end-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.player-btn, #restartBtn, #homeBtn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.player-btn {
+  background: #4ec0ca;
+  color: #fff;
+}
+
+#restartBtn {
+  background: #ff9800;
+  color: #fff;
+}
+
+#homeBtn {
+  background: #4caf50;
+  color: #fff;
+}
+
+.player-btn:hover,
+#restartBtn:hover,
+#homeBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.hint {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #555;
+}
+
+/* Countdown overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 72px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(0,0,0,0.7);
+  z-index: 9;
+}
+
+.hidden {
+  display: none;
+}
+
+
+.win-image {
+  max-width: 220px;
+  max-height: 180px;
+  margin-top: 10px;
+  border-radius: 10px;
+  object-fit: cover;
+}
